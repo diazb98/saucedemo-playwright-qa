@@ -1,0 +1,22 @@
+{
+  "name": "saucedemo-playwright-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automatización de pruebas E2E de SauceDemo con Playwright y TypeScript",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.1.2"
+  }
+}
