@@ -27,7 +27,7 @@ jobs:
           SAUCE_PASSWORD: ${{ secrets.SAUCE_PASSWORD }}
       # Se publica solo el resumen JUnit: el reporte HTML y las trazas
       # contienen los valores escritos en los formularios.
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: ${{ !cancelled() }}
         with:
           name: resultados-junit
